@@ -1,0 +1,5 @@
+current = 0.3
+resistance = 500
+voltage = current * resistance
+print(f"voltage: {voltage} V")
+print("Day 1 Finally Complete")
